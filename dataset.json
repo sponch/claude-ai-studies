@@ -1,0 +1,11 @@
+[
+  {
+    "task": "Write a Python function that takes an AWS S3 bucket name and returns True if it follows AWS naming conventions (lowercase, 3-63 characters, starts with letter or number, contains only letters, numbers, hyphens, and periods)"
+  },
+  {
+    "task": "Write a regex pattern that matches valid AWS IAM role names (must start with a letter or underscore, contain only alphanumeric characters, hyphens, and underscores, and be 1-64 characters long)"
+  },
+  {
+    "task": "Write a Python function that takes an AWS CloudWatch log group name and extracts the application name and environment (e.g., '/aws/lambda/myapp-prod' should return {'app': 'myapp', 'env': 'prod'})"
+  }
+]
