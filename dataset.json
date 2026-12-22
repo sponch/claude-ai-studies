@@ -1,11 +1,14 @@
 [
   {
-    "task": "Write a Python function that takes an AWS S3 bucket name and returns True if it follows AWS naming conventions (lowercase, 3-63 characters, starts with letter or number, contains only letters, numbers, hyphens, and periods)"
+    "task": "Parse an AWS S3 bucket name from an S3 URI in the format 's3://bucket-name/key/path'. Extract only the bucket name.",
+    "format": "regexp"
   },
   {
-    "task": "Write a regex pattern that matches valid AWS IAM role names (must start with a letter or underscore, contain only alphanumeric characters, hyphens, and underscores, and be 1-64 characters long)"
+    "task": "Create a JSON policy document that allows an IAM user to perform GetObject and PutObject actions on a specific S3 bucket named 'my-data-bucket'.",
+    "format": "json"
   },
   {
-    "task": "Write a Python function that takes an AWS CloudWatch log group name and extracts the application name and environment (e.g., '/aws/lambda/myapp-prod' should return {'app': 'myapp', 'env': 'prod'})"
+    "task": "Write a Python function that takes an AWS CloudWatch log message timestamp in ISO 8601 format and returns the number of hours elapsed since that time.",
+    "format": "python"
   }
 ]
