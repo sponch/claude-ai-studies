@@ -1,0 +1,50 @@
+[
+  {
+    "prompt_inputs": {
+      "height": "180 cm",
+      "weight": "82 kg",
+      "goal": "muscle building with caloric surplus for strength training",
+      "restrictions": "vegetarian"
+    },
+    "solution_criteria": [
+      "Meal plan covers one full day with breakfast, lunch, dinner, and snacks",
+      "Provides high protein intake (minimum 1.6g per kg body weight) from vegetarian sources",
+      "Includes caloric surplus appropriate for muscle building (approximately 2800-3200 calories)",
+      "Respects vegetarian dietary restriction with no meat, poultry, or fish"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with a strength-training athlete requiring high protein intake and caloric surplus for muscle building, specifying dietary restrictions like vegetarian"
+  },
+  {
+    "prompt_inputs": {
+      "height": "178 cm",
+      "weight": "72 kg",
+      "goal": "Marathon training - carbohydrate loading for sustained energy and endurance performance",
+      "restrictions": "No refined sugars, prefers whole foods only"
+    },
+    "solution_criteria": [
+      "Meal plan covers full day (breakfast, lunch, dinner, snacks) with emphasis on complex carbohydrates and whole foods",
+      "Caloric and macronutrient distribution supports endurance athlete needs with carbohydrate-focused macros",
+      "All foods are whole, unrefined options with no added sugars",
+      "Plan is concise and actionable (fits in 1 day format without excessive detail)"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with an endurance athlete (marathon runner) needing carbohydrate loading and sustained energy throughout the day, with preference for whole foods"
+  },
+  {
+    "prompt_inputs": {
+      "height": "178 cm",
+      "weight": "75 kg",
+      "goal": "Maintain current weight while maximizing strength and endurance for boxing competition in 3 days",
+      "restrictions": "No dairy, no processed foods"
+    },
+    "solution_criteria": [
+      "Meal plan contains exactly 3 meals that total approximately 2,400-2,600 calories",
+      "All meals comply with stated restrictions (no dairy, no processed foods)",
+      "Plan includes adequate protein (minimum 150g) to support athletic performance",
+      "Meals are practical and can be prepared/consumed within a single day"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with a weight-class athlete (boxer/wrestler) needing a calorie-controlled meal plan that maintains performance while meeting strict weight targets"
+  }
+]

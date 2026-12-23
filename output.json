@@ -1,0 +1,65 @@
+[
+  {
+    "output": "# Nutrition Plan for Muscle Building (Vegetarian)\n\n## Daily Caloric Intake\n**~2,800-3,000 calories/day** (10-15% surplus for muscle gain)\n\n## Macronutrient Targets\n- **Protein: 130-150g/day** (1.6-1.8g per kg bodyweight)\n- **Carbs: 350-400g/day** (fuel for training)\n- **Fats: 70-85g/day** (hormonal health)\n\n## Best Protein Sources\n- Greek yogurt (20g protein/serving)\n- Cottage cheese (28g/cup)\n- Eggs & egg whites\n- Legumes (lentils, chickpeas, beans)\n- Tofu & tempeh\n- Protein powder (whey or plant-based)\n- Paneer\n- Nuts & seeds\n\n## Sample Daily Breakdown\n**Breakfast:** Oatmeal + Greek yogurt + berries + almonds\n**Snack:** Protein shake\n**Lunch:** Lentil curry + brown rice + vegetables\n**Snack:** Cottage cheese + fruit\n**Dinner:** Tofu stir-fry + quinoa + broccoli\n**Evening:** Casein shake or milk\n\n## Key Tips\n\u2713 Distribute protein evenly across 4-5 meals\n\u2713 Time carbs around workouts\n\u2713 Track intake for 2 weeks to dial in calories\n\u2713 Adjust if not gaining 0.5-1 kg/month\n\nWould you like specific meal ideas or recipes?",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "180 cm",
+        "weight": "82 kg",
+        "goal": "muscle building with caloric surplus for strength training",
+        "restrictions": "vegetarian"
+      },
+      "solution_criteria": [
+        "Meal plan covers one full day with breakfast, lunch, dinner, and snacks",
+        "Provides high protein intake (minimum 1.6g per kg body weight) from vegetarian sources",
+        "Includes caloric surplus appropriate for muscle building (approximately 2800-3200 calories)",
+        "Respects vegetarian dietary restriction with no meat, poultry, or fish"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with a strength-training athlete requiring high protein intake and caloric surplus for muscle building, specifying dietary restrictions like vegetarian"
+    },
+    "score": 3,
+    "reasoning": "The solution violates a mandatory requirement by failing to provide 'meals with exact foods, portions, and timing.' While it includes daily caloric totals, macronutrient targets, and vegetarian sources, the sample daily breakdown is vague (e.g., 'Oatmeal + Greek yogurt + berries + almonds' without portions). Without specific quantities and meal timing, the plan cannot be verified as meeting the 2,800-3,000 calorie target or the protein distribution strategy. The solution reads more as a template/framework than a concrete 1-day meal plan with actionable specifics."
+  },
+  {
+    "output": "# Marathon Training Nutrition Plan\n\n## Daily Macronutrient Focus\n- **Carbohydrates: 55-65%** of calories (whole grain sources)\n- **Protein: 15-20%** (recovery and muscle maintenance)\n- **Fat: 20-25%** (sustained energy)\n\n## Recommended Foods\n\n### Complex Carbohydrates (Primary fuel)\n- Oats, barley, quinoa, brown rice, farro\n- Sweet potatoes, regular potatoes with skin\n- Legumes (lentils, beans, chickpeas)\n- Whole grain bread, pasta\n- Fruits (bananas, berries, apples, dates for natural sugars)\n\n### Proteins\n- Chicken, turkey, lean beef\n- Fish (salmon, mackerel for omega-3s)\n- Eggs\n- Greek yogurt\n- Nuts and seeds\n\n### Healthy Fats\n- Avocados\n- Olive oil, coconut oil\n- Nuts (almonds, walnuts)\n- Chia and flax seeds\n\n### Hydration & Electrolytes\n- Water (primary)\n- Coconut water (natural electrolytes)\n- Herbal teas\n\n## Sample Daily Structure\n- **Breakfast:** Oats + banana + almonds\n- **Lunch:** Brown rice + grilled chicken + vegetables\n- **Snacks:** Apple + almond butter, homemade energy balls (dates + nuts)\n- **Dinner:** Sweet potato + salmon + greens\n\nThis fuels endurance performance while maintaining whole-food integrity.",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "178 cm",
+        "weight": "72 kg",
+        "goal": "Marathon training - carbohydrate loading for sustained energy and endurance performance",
+        "restrictions": "No refined sugars, prefers whole foods only"
+      },
+      "solution_criteria": [
+        "Meal plan covers full day (breakfast, lunch, dinner, snacks) with emphasis on complex carbohydrates and whole foods",
+        "Caloric and macronutrient distribution supports endurance athlete needs with carbohydrate-focused macros",
+        "All foods are whole, unrefined options with no added sugars",
+        "Plan is concise and actionable (fits in 1 day format without excessive detail)"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with an endurance athlete (marathon runner) needing carbohydrate loading and sustained energy throughout the day, with preference for whole foods"
+    },
+    "score": 2,
+    "reasoning": "While the solution demonstrates strong understanding of marathon nutrition principles and whole-food requirements, it fails to meet three critical mandatory requirements: (1) no daily caloric total is specified, (2) no portion sizes are provided for any meals, and (3) no meal timing is indicated. The solution reads more as a general nutritional framework than an actionable 1-day meal plan. For a 178cm, 72kg athlete in marathon training, a specific caloric target (likely 2,800-3,200 calories) with exact portions and timing would be essential. The vague sample meals cannot be used to verify macronutrient compliance or provide practical guidance."
+  },
+  {
+    "output": "# 3-Day Pre-Competition Nutrition Plan\n\n## Daily Caloric Target\n~2,500-2,700 calories (maintenance for your stats)\n\n## Macronutrient Focus\n- **Protein**: 150-165g (high for recovery/strength)\n- **Carbs**: 300-350g (fuel for training + competition)\n- **Fat**: 70-85g (hormone support)\n\n## Sample Daily Structure\n\n### Breakfast\n- Oatmeal with banana, berries, almond butter\n- Eggs or tofu scramble\n- Coffee with coconut milk\n\n### Mid-Morning\n- Rice cakes with almond butter\n- Apple or orange\n\n### Lunch\n- Grilled chicken/fish or legume-based protein\n- Sweet potato or white rice\n- Leafy greens with olive oil\n\n### Pre-Training Snack (2-3 hrs before)\n- Rice + lean protein (easy to digest)\n- Honey or dates\n- Coconut water\n\n### Post-Training\n- Protein source (fish, chicken, legumes)\n- Quick carbs (white rice, banana)\n\n### Dinner\n- Lean protein (grass-fed beef, wild fish, beans)\n- Complex carbs\n- Vegetables\n\n### Evening (if needed)\n- Coconut yogurt alternative or nut butter\n\n## Key Strategies\n\u2713 **Hydrate heavily** (3-4L+ water daily)\n\u2713 **Prioritize easily digestible carbs** day-of competition\n\u2713 **Avoid new foods** - stick to what your body knows\n\u2713 **Time carbs** around training for performance\n\n**Adjust portions if weight fluctuates.**",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "178 cm",
+        "weight": "75 kg",
+        "goal": "Maintain current weight while maximizing strength and endurance for boxing competition in 3 days",
+        "restrictions": "No dairy, no processed foods"
+      },
+      "solution_criteria": [
+        "Meal plan contains exactly 3 meals that total approximately 2,400-2,600 calories",
+        "All meals comply with stated restrictions (no dairy, no processed foods)",
+        "Plan includes adequate protein (minimum 150g) to support athletic performance",
+        "Meals are practical and can be prepared/consumed within a single day"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with a weight-class athlete (boxer/wrestler) needing a calorie-controlled meal plan that maintains performance while meeting strict weight targets"
+    },
+    "score": 3,
+    "reasoning": "The solution violates two mandatory requirements: (1) It fails to provide 'exact foods, portions, and timing' - portions are completely absent, making the plan unverifiable; (2) It provides a 3-day framework rather than a single 1-day meal plan as requested. While the nutritional guidance is sound and restrictions are respected, the lack of specific portions means caloric totals cannot be confirmed, and the scope is wrong. The solution reads as a template rather than a concrete, executable plan."
+  }
+]
